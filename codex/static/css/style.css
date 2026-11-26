@@ -1,13 +1,13 @@
 /* CoDex project page.
-   Layout follows the CrossFormer/CHORUS project-page style with a charcoal accent.
+   Layout follows the CrossFormer/CHORUS project-page style with a navy accent.
    To retheme the page, change --accent, --accent-hover and the two accent alphas below. */
 
 :root {
-  --accent: #36454f;                 /* charcoal */
-  --accent-hover: #232d34;
-  --accent-soft: #e2e6e9;            /* best-cell highlight */
-  --accent-line: rgba(54, 69, 79, 0.18);
-  --accent-shadow: rgba(35, 45, 52, 0.10);
+  --accent: #1e3a6e;                 /* navy */
+  --accent-hover: #152b52;
+  --accent-soft: #e0e7f1;            /* best-cell highlight */
+  --accent-line: rgba(30, 58, 110, 0.16);
+  --accent-shadow: rgba(21, 43, 82, 0.10);
 
   --ink: #363636;                    /* headings */
   --text: #4a4a4a;                   /* body copy */
@@ -100,7 +100,7 @@ b, strong { color: var(--ink); font-weight: 600; }
 .author-link {
   color: var(--text-soft);
   font-weight: 500;
-  border-bottom: 1px solid rgba(54, 69, 79, 0.45);
+  border-bottom: 1px solid rgba(30, 58, 110, 0.45);
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 .author-link:hover {

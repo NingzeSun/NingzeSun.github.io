@@ -1,5 +1,5 @@
 /* Stylesheet from Jon Barron's website template: https://github.com/jonbarron/jonbarron.github.io
-   Link colors changed from blue/orange to charcoal, with a soft underline so links stand out from black text. */
+   Link colors changed from blue/orange to navy, with a soft underline so links stand out from black text. */
 
 /* latin-ext */
 @font-face {
@@ -67,15 +67,15 @@
 }
 
 a {
-  color: #36454f;
+  color: #1e3a6e;
   text-decoration: underline;
-  text-decoration-color: rgba(54, 69, 79, 0.3);
+  text-decoration-color: rgba(30, 58, 110, 0.3);
   text-underline-offset: 2px;
 }
 
 a:focus,
 a:hover {
-  color: #1c2328;
+  color: #0f4d92;
   text-decoration-color: currentColor;
 }
 
