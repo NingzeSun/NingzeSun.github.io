@@ -1,13 +1,13 @@
 /* CoDex project page.
-   Layout follows the CrossFormer/CHORUS project-page style with a blue accent.
+   Layout follows the CrossFormer/CHORUS project-page style with a charcoal accent.
    To retheme the page, change --accent, --accent-hover and the two accent alphas below. */
 
 :root {
-  --accent: #2c6bc4;
-  --accent-hover: #2358a3;
-  --accent-soft: #dce7f5;            /* best-cell highlight, same as the paper tables */
-  --accent-line: rgba(44, 107, 196, 0.16);
-  --accent-shadow: rgba(35, 88, 163, 0.10);
+  --accent: #36454f;                 /* charcoal */
+  --accent-hover: #232d34;
+  --accent-soft: #e2e6e9;            /* best-cell highlight */
+  --accent-line: rgba(54, 69, 79, 0.18);
+  --accent-shadow: rgba(35, 45, 52, 0.10);
 
   --ink: #363636;                    /* headings */
   --text: #4a4a4a;                   /* body copy */
@@ -100,7 +100,7 @@ b, strong { color: var(--ink); font-weight: 600; }
 .author-link {
   color: var(--text-soft);
   font-weight: 500;
-  border-bottom: 1px solid rgba(44, 107, 196, 0.45);
+  border-bottom: 1px solid rgba(54, 69, 79, 0.45);
   transition: color 0.15s ease, border-color 0.15s ease;
 }
 .author-link:hover {
@@ -347,7 +347,7 @@ b, strong { color: var(--ink); font-weight: 600; }
 
 .component-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 0.9rem;
   margin-top: 1.5rem;
 }
