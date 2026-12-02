@@ -1,4 +1,4 @@
-/* CoDex project page.
+/* CoDDP project page.
    Layout follows the CrossFormer/CHORUS project-page style with a navy accent.
    To retheme the page, change --accent, --accent-hover and the two accent alphas below. */
 
@@ -521,7 +521,7 @@ b, strong { color: var(--ink); font-weight: 600; }
 }
 .link-button:hover { color: var(--accent-hover); text-decoration: underline; }
 
-/* Horizontal bar chart: one series; CoDex in the accent, everything else neutral. */
+/* Horizontal bar chart: one series; CoDDP in the accent, everything else neutral. */
 .chart-title {
   margin: 0 0 0.6rem;
   color: var(--ink);
